@@ -6,13 +6,14 @@ Scenery of the airport of Bucaramanga, Santander (Colombia) for **X-Plane 12 and
 
 Taken in X-Plane 11.
 
-![Entrance of the terminal](screenshots/01_terminal_entrance.jpg)
+![Aprons, terminal, tower and hangars from above](screenshots/01_apron_from_above.jpg)
 
 | | |
 |---|---|
-| ![Aprons, terminal, tower and hangars from above](screenshots/02_apron_from_above.jpg)<br>Aprons, terminal, tower and hangars from above | ![Check-in hall](screenshots/03_check_in_hall.jpg)<br>Check-in hall |
-| ![Control tower (the aircraft in the hangar is not part of the scenery)](screenshots/04_control_tower.jpg)<br>Control tower (the aircraft in the hangar is not part of the scenery) | ![General aviation hangars](screenshots/05_hangars_from_above.jpg)<br>General aviation hangars |
-| ![Aviacol hangar](screenshots/06_aviacol_hangar.jpg)<br>Aviacol hangar | ![Displaced threshold 35](screenshots/07_threshold_35.jpg)<br>Displaced threshold 35 |
+| ![Check-in hall](screenshots/02_check_in_hall.jpg)<br>Check-in hall | ![Control tower (the aircraft in the hangar is not part of the scenery)](screenshots/03_control_tower.jpg)<br>Control tower (the aircraft in the hangar is not part of the scenery) |
+| ![General aviation hangars](screenshots/04_hangars_from_above.jpg)<br>General aviation hangars | ![Aviacol hangar](screenshots/05_aviacol_hangar.jpg)<br>Aviacol hangar |
+
+![Displaced threshold 35](screenshots/06_threshold_35.jpg)
 
 ## Download
 
