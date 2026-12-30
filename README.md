@@ -2,6 +2,18 @@
 
 Scenery of the airport of Bucaramanga, Santander (Colombia) for **X-Plane 12 and X-Plane 11**, at 1:1 scale, modelled in Blender from dated photos, videos and satellite images. It shows the airport as it was in December 2026.
 
+## Screenshots
+
+Taken in X-Plane 11.
+
+![Entrance of the terminal](screenshots/01_terminal_entrance.jpg)
+
+| | |
+|---|---|
+| ![Aprons, terminal, tower and hangars from above](screenshots/02_apron_from_above.jpg)<br>Aprons, terminal, tower and hangars from above | ![Check-in hall](screenshots/03_check_in_hall.jpg)<br>Check-in hall |
+| ![Control tower (the aircraft in the hangar is not part of the scenery)](screenshots/04_control_tower.jpg)<br>Control tower (the aircraft in the hangar is not part of the scenery) | ![General aviation hangars](screenshots/05_hangars_from_above.jpg)<br>General aviation hangars |
+| ![Aviacol hangar](screenshots/06_aviacol_hangar.jpg)<br>Aviacol hangar | ![Displaced threshold 35](screenshots/07_threshold_35.jpg)<br>Displaced threshold 35 |
+
 ## Download
 
 | Simulator | File | What it brings |
@@ -57,6 +69,7 @@ If something looks wrong, [open an issue](https://github.com/William19D/skbg-buc
 | `bucaramanga/tools/` | Scripts that write the layout and place the objects |
 | `bucaramanga/research/` | Where each measurement comes from |
 | `bucaramanga/install/` | Text of the `README.txt` of each package |
+| `screenshots/` | The pictures of this page |
 | `LICENSE.txt` | What you may do with all this, and what not |
 
 The reference photos, the satellite images and the original terrain tile of X-Plane are not here: they belong to their authors. The tool that builds and exports the scenery from these sources is not public.
