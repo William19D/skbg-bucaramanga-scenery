@@ -1,0 +1,37 @@
+"""Materials of the pier and of the east wing. Colours read on the photo from the tower (Dec 2025), V2 (22 Dec 2026), V3, V4 and Street View (Aug 2023)."""
+MATERIALS = {
+    # pier
+    "slat_silver": dict(base="metal_grey", color=(156, 157, 153), rough=.58, metal=.20, vary=0, streaks=0,                          # V3: dark runs from the upper edge, joints every three metres
+                        aging=dict(runs=.62, reach=.9, rim=.40, corner=.15, tone=.035, grain=.014, panels=dict(w=3.05, h=0, joint=.018, dark=.45, tone=.045), slats=dict(h=.116, dark=.30))),
+    "slat_dark": dict(base="metal_grey", color=(84, 94, 112), rough=.55, metal=.22, vary=0, streaks=0, aging=dict(runs=.40, reach=1.0, rim=.25, tone=.04, grain=.012, panels=dict(w=3.05, h=0, joint=.018, dark=.4, tone=.04), slats=dict(h=.116, dark=.30))),
+    "band_olive": dict(base="paint", color=(116, 115, 106), rough=.85, vary=0, streaks=0, splash=0, aging=dict(runs=.24, reach=1.0, rim=.20, foot=.48, foot_h=.55, corner=.22, tone=.06, grain=.022)),
+    "dado_olive": dict(base="paint", color=(132, 130, 116), rough=.85, vary=0, streaks=0, splash=0, aging=dict(runs=.22, reach=.9, rim=.20, foot=.42, foot_h=.5, corner=.24, tone=.06, grain=.022)),
+    "wall_pale": dict(base="paint", color=(188, 194, 200), rough=.7, vary=0, streaks=0, aging=dict(runs=.40, reach=2.2, rim=.28, foot=.25, corner=.22, tone=.04, grain=.014)),
+    "fascia_brown": dict(base="metal_grey", color=(112, 66, 54), rough=.6, metal=.1),
+    "door_navy": dict(base="metal_grey", color=(44, 56, 80), rough=.5, metal=.1),
+    # east wing
+    "band_wing": dict(base="paint", color=(208, 207, 201), rough=.68, vary=0, streaks=0, splash=0, aging=dict(runs=.46, reach=1.6, rim=.32, foot=.14, corner=.22, tone=.04, grain=.014)),
+    "spandrel_beige": dict(base="metal_grey", color=(178, 171, 148), rough=.6, metal=.05, vary=0, streaks=0, aging=dict(runs=.34, reach=1.2, rim=.25, corner=.2, tone=.035, grain=.012, panels=dict(w=1.5, h=0, joint=.010, dark=.35, tone=.04))),
+    "panel_frost": dict(base="glass_enamel", color=(176, 190, 198), rough=.25),
+    "base_grey": dict(base="paint", color=(116, 112, 101), rough=.85, vary=0, splash=0, aging=dict(runs=.26, reach=1.0, rim=.2, foot=.48, foot_h=.5, corner=.24, tone=.07, grain=.022)),
+    "fascia_red": dict(base="red", color=(176, 38, 32), rough=.5),
+    "door_blue": dict(base="blue", color=(44, 86, 150), rough=.5),
+    "pane_amber": dict(base="glass_enamel", color=(226, 186, 92), rough=.18),
+    "pane_red": dict(base="glass_enamel", color=(176, 54, 70), rough=.18),
+    "pane_blue": dict(base="glass_enamel", color=(70, 104, 170), rough=.18),
+    "pane_violet": dict(base="glass_enamel", color=(120, 84, 146), rough=.18),
+    "pane_green": dict(base="glass_enamel", color=(86, 148, 118), rough=.18),
+    "blind_wing": dict(base="fabric", color=(178, 182, 182), rough=.8),
+    "glass_court": dict(base="glass", color=(30, 38, 40), alpha=.70),
+    "glass_tint": dict(base="glass", color=(232, 222, 158), alpha=.34),
+    "pane_wood": dict(base="wood", color=(186, 148, 104)),
+    "louvre_grey": dict(base="metal_grey", color=(112, 116, 117)),
+    "membrane": dict(base="fabric", color=(216, 206, 184), rough=.75, vary=0, aging=dict(runs=.30, foot=.20, stains=.10, tone=.05, grain=.014)),
+    "tile_terrace": dict(base="floor_tile", color=(204, 195, 178), rough=.45, vary=.06),
+    "terracotta": dict(base="orange", color=(172, 92, 62), rough=.8),
+    "kiosk_grey": dict(base="metal_dark", color=(62, 64, 68), rough=.55, metal=.2),
+    "awning_dark": dict(base="fabric", color=(50, 53, 58), rough=.8),
+    "gate_green": dict(base="green", color=(40, 112, 82), rough=.55),
+    "turf": dict(base="green", color=(74, 118, 62), rough=.95),
+    "glass_railing": dict(base="glass", color=(196, 216, 220)),
+}

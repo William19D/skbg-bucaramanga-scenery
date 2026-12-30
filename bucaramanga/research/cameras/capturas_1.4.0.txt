@@ -1,0 +1,13 @@
+# Cameras of the captures of the owner (version 1.4.0, X-Plane 11, 26 Dec 2026), near them, not solved unless it says so: one per line, as `apt.py look bucaramanga --sim xp11 --shot "..."` takes them; n... with --night.
+# The number is the one of research/capturas_1.4.0. 96, 98, 103, 104 and 105 showed nothing wrong and have none.
+c94;84.00,760.00,9.00;52.00,787.00,2.00;31.18    # beside the PAPI of 35: no mast of ours (X-Plane draws its own, the viewer does not)
+c95;-407.52,-45.49,5.40;-402.66,-54.05,8.30;31.18    # girders of the check-in hall
+c97;-377.70,-27.21,6.60;-391.46,-20.96,3.70;31.18    # seats back to back
+c100;-0.48,-1243.15,12.37;-0.48,-1213.15,-0.61;30.5    # behind the end of 17: no localizer of ours
+c101;-292.00,-372.00,48.00;-302.00,-345.00,14.00;31.18    # road of the air traffic building
+c102;-506.00,-52.00,48.00;-529.00,-36.00,0.00;31.18    # roundabout in front of the terminal
+c106;-274.47,-221.24,7.28;-256.93,-215.25,-0.23;31.18    # solved on the ACA portal (5 px): lines into the hangars
+c107;170.00,960.00,260.00;-150.00,610.00,0.00;31.18    # yard of the works and the woods east of A
+c108;-104.61,231.00,60.46;-117.16,205.04,32.74;31.18    # solved on the lines of taxiway A and the shore of the south lake (2 m): trees
+c109;-132.00,-42.00,75.00;-66.00,-36.00,-2.00;31.18    # exit C
+a109;-110.00,-666.00,100.00;-24.00,-666.00,-2.00;31.18    # exit A, both corners (found with the search, not on a capture)

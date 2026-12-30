@@ -1,0 +1,238 @@
+{
+ "image": "not stored: YouTube WlmFC5Kps80, second 0.2, scaled to 1920 x 1080",
+ "size": [
+  1920,
+  1080
+ ],
+ "points": [
+  {
+   "name": "stop bar of the airliners, east end",
+   "px": [
+    273.6,
+    940.2
+   ],
+   "tsz": [
+    -403.309,
+    36.227,
+    0.0
+   ]
+  },
+  {
+   "name": "stop bar of the airliners, west end",
+   "px": [
+    466.6,
+    925.8
+   ],
+   "tsz": [
+    -401.566,
+    35.169,
+    0.0
+   ]
+  },
+  {
+   "name": "stop bar of the ATR, east end",
+   "px": [
+    112.8,
+    884.6
+   ],
+   "tsz": [
+    -400.688,
+    40.544,
+    0.0
+   ]
+  },
+  {
+   "name": "stop bar of the ATR, west end",
+   "px": [
+    286.0,
+    871.6
+   ],
+   "tsz": [
+    -398.945,
+    39.485,
+    0.0
+   ]
+  },
+  {
+   "name": "east plate B737 A320 A319, far outer corner",
+   "px": [
+    82.6,
+    939.8
+   ],
+   "tsz": [
+    -404.093,
+    38.096,
+    0.0
+   ]
+  },
+  {
+   "name": "the same, near inner corner",
+   "px": [
+    275.6,
+    959.4
+   ],
+   "tsz": [
+    -404.238,
+    35.469,
+    0.0
+   ]
+  },
+  {
+   "name": "the same, near outer corner",
+   "px": [
+    159.3,
+    970.5
+   ],
+   "tsz": [
+    -405.297,
+    36.113,
+    0.0
+   ]
+  },
+  {
+   "name": "west plate B737 A320 A319, far inner corner",
+   "px": [
+    462.7,
+    907.1
+   ],
+   "tsz": [
+    -400.606,
+    35.978,
+    0.0
+   ]
+  },
+  {
+   "name": "the same, far outer corner",
+   "px": [
+    559.2,
+    898.0
+   ],
+   "tsz": [
+    -399.546,
+    35.335,
+    0.0
+   ]
+  },
+  {
+   "name": "the same, near outer corner",
+   "px": [
+    634.9,
+    923.0
+   ],
+   "tsz": [
+    -400.75,
+    33.352,
+    0.0
+   ]
+  },
+  {
+   "name": "the same, near inner corner",
+   "px": [
+    544.3,
+    933.5
+   ],
+   "tsz": [
+    -401.81,
+    33.995,
+    0.0
+   ]
+  },
+  {
+   "name": "west plate ATR72 ATR42, far outer corner",
+   "px": [
+    403.3,
+    852.0
+   ],
+   "tsz": [
+    -397.005,
+    39.442,
+    0.0
+   ]
+  },
+  {
+   "name": "the same, near outer corner",
+   "px": [
+    424.6,
+    862.0
+   ],
+   "tsz": [
+    -397.654,
+    38.374,
+    0.0
+   ]
+  },
+  {
+   "name": "the same, near inner corner",
+   "px": [
+    324.1,
+    869.7
+   ],
+   "tsz": [
+    -398.722,
+    39.022,
+    0.0
+   ]
+  },
+  {
+   "name": "area under the bridge, corner at 2.1 m from the axis",
+   "px": [
+    785.8,
+    981.0
+   ],
+   "tsz": [
+    -403.305,
+    30.224,
+    0.0
+   ]
+  },
+  {
+   "name": "area under the bridge, tip towards the runway",
+   "px": [
+    942.7,
+    882.7
+   ],
+   "tsz": [
+    -396.882,
+    31.939,
+    0.0
+   ]
+  }
+ ],
+ "note": "Ground of stand 4 as z = 0. The marshaller: top of the cap at pixel 1248, 968; at 1.76 m over the ground that is u .1 from the axis (+-.4) and v -59.5 (+-.5), measured on 26 Dec 2026. Check: the crew member at 1747, 859 comes out .2 m from where the feet are seen.",
+ "prior": {
+  "position": [
+   -433.2,
+   13.0,
+   5.8
+  ],
+  "position_sigma": [
+   6,
+   6,
+   2
+  ],
+  "yaw": 62.8,
+  "yaw_sigma": 4,
+  "pitch": -2.6,
+  "fov": 29.2,
+  "fov_sigma": 6
+ },
+ "solution": {
+  "t": -433.1779,
+  "s": 12.9373,
+  "z": 5.6827,
+  "yaw": 62.6421,
+  "pitch": -2.4768,
+  "roll": 0.0,
+  "fov": 29.2512,
+  "median_px": 3.82,
+  "worst_px": 15.94,
+  "sigma": {
+   "t": 1.913,
+   "s": 1.379,
+   "z": 0.371,
+   "yaw": 0.572,
+   "pitch": 0.419,
+   "fov": 1.732
+  }
+ }
+}

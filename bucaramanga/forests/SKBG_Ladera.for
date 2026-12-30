@@ -1,0 +1,18 @@
+A
+800
+FOREST
+
+TEXTURE SKBG_Arboleda.png
+LOD 9000
+SCALE_X 2048
+SCALE_Y 2048
+SPACING 5.5 5.5
+RANDOM 2.7 2.7
+
+#    s    t    w    h  offset percent  min  max quads layer name
+TREE 18 1546 483 195 244 26 2.4 4.4 2 0 SKBG_Arbusto_SKBG_Arbusto_Torre
+TREE 540 1546 468 196 170 24 2.2 4 2 0 SKBG_Arbusto_SKBG_Arbusto
+TREE 1039 1546 481 256 344 18 2.8 5 2 0 SKBG_Arbusto_Torre_SKBG_Arbusto
+TREE 1554 1546 475 207 313 14 2.8 4.8 2 0 SKBG_Arbusto_Torre_SKBG_Arbusto
+TREE 1037 1034 486 376 300 9 5 8 2 0 SKBG_Ficus_B_SKBG_Oscuro_A_SKBG_Arbusto
+TREE 1553 1034 480 458 202 9 5 8 2 0 SKBG_Abierto_B_SKBG_Abierto_A_SKBG_Arbusto_Torre

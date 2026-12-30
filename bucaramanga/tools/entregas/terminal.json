@@ -1,0 +1,543 @@
+{
+ "rooms": {
+  "Terminal": [
+   {
+    "outline": [
+     [
+      -393.19,
+      -61.57
+     ],
+     [
+      -468.23,
+      -16.0
+     ],
+     [
+      -461.38,
+      -4.71
+     ],
+     [
+      -386.33,
+      -50.28
+     ]
+    ],
+    "z": 7.0,
+    "cell": 9,
+    "range_m": 28,
+    "strength": 0.9,
+    "down": true
+   },
+   {
+    "outline": [
+     [
+      -376.34,
+      -35.76
+     ],
+     [
+      -418.74,
+      -10.02
+     ],
+     [
+      -411.32,
+      2.21
+     ],
+     [
+      -368.92,
+      -23.54
+     ]
+    ],
+    "z": 9.0,
+    "cell": 10,
+    "range_m": 28,
+    "strength": 0.8,
+    "down": true
+   },
+   {
+    "outline": [
+     [
+      -341.47,
+      -43.83
+     ],
+     [
+      -363.1,
+      -30.7
+     ],
+     [
+      -360.86,
+      -27.03
+     ],
+     [
+      -339.24,
+      -40.16
+     ]
+    ],
+    "z": 5.8,
+    "cell": 5,
+    "range_m": 14,
+    "strength": 0.7,
+    "down": true
+   },
+   {
+    "outline": [
+     [
+      -372.93,
+      -81.0
+     ],
+     [
+      -471.74,
+      -21.0
+     ],
+     [
+      -469.15,
+      -16.73
+     ],
+     [
+      -370.34,
+      -76.73
+     ]
+    ],
+    "z": 7.2,
+    "cell": 6.3,
+    "range_m": 16,
+    "strength": 0.5,
+    "down": true
+   }
+  ],
+  "Porteria": [
+   {
+    "outline": [
+     [
+      -338.97,
+      -90.97
+     ],
+     [
+      -345.47,
+      -87.03
+     ],
+     [
+      -341.58,
+      -80.62
+     ],
+     [
+      -335.08,
+      -84.56
+     ]
+    ],
+    "z": 2.9,
+    "cell": 5,
+    "range_m": 12,
+    "strength": 0.6
+   }
+  ]
+ },
+ "links": [
+  {
+   "name": "Terminal, puerta 14",
+   "from_tsz": [
+    -396.01,
+    -64.65,
+    3.6
+   ],
+   "to_tsz": [
+    -392.64,
+    -59.09,
+    3.6
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Terminal, puerta 13",
+   "from_tsz": [
+    -399.07,
+    -62.79,
+    3.6
+   ],
+   "to_tsz": [
+    -395.7,
+    -57.23,
+    3.6
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Terminal, puerta 12",
+   "from_tsz": [
+    -406.65,
+    -58.19,
+    3.6
+   ],
+   "to_tsz": [
+    -403.28,
+    -52.63,
+    3.6
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Terminal, puerta 11",
+   "from_tsz": [
+    -409.75,
+    -56.31,
+    3.6
+   ],
+   "to_tsz": [
+    -406.38,
+    -50.75,
+    3.6
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Terminal, puerta 10",
+   "from_tsz": [
+    -417.36,
+    -51.69,
+    3.6
+   ],
+   "to_tsz": [
+    -413.98,
+    -46.13,
+    3.6
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Terminal, puerta 9",
+   "from_tsz": [
+    -420.41,
+    -49.83,
+    3.6
+   ],
+   "to_tsz": [
+    -417.04,
+    -44.27,
+    3.6
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Terminal, puerta 8",
+   "from_tsz": [
+    -428.18,
+    -45.12,
+    3.6
+   ],
+   "to_tsz": [
+    -424.8,
+    -39.56,
+    3.6
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Terminal, puerta 7",
+   "from_tsz": [
+    -431.6,
+    -43.04,
+    3.6
+   ],
+   "to_tsz": [
+    -428.22,
+    -37.48,
+    3.6
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Terminal, puerta 6",
+   "from_tsz": [
+    -438.96,
+    -38.57,
+    3.6
+   ],
+   "to_tsz": [
+    -435.58,
+    -33.01,
+    3.6
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Terminal, puerta 5",
+   "from_tsz": [
+    -442.36,
+    -36.5,
+    3.6
+   ],
+   "to_tsz": [
+    -438.99,
+    -30.95,
+    3.6
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Terminal, puerta 4",
+   "from_tsz": [
+    -449.72,
+    -32.03,
+    3.6
+   ],
+   "to_tsz": [
+    -446.35,
+    -26.48,
+    3.6
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Terminal, puerta 3",
+   "from_tsz": [
+    -452.96,
+    -30.07,
+    3.6
+   ],
+   "to_tsz": [
+    -449.59,
+    -24.51,
+    3.6
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Terminal, puerta 2",
+   "from_tsz": [
+    -460.4,
+    -25.55,
+    3.6
+   ],
+   "to_tsz": [
+    -457.02,
+    -20.0,
+    3.6
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Terminal, puerta 1",
+   "from_tsz": [
+    -463.91,
+    -23.42,
+    3.6
+   ],
+   "to_tsz": [
+    -460.54,
+    -17.86,
+    3.6
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Terminal, anden",
+   "from_tsz": [
+    -372.33,
+    -78.09,
+    3.6
+   ],
+   "to_tsz": [
+    -467.64,
+    -20.22,
+    3.6
+   ],
+   "width": 1.4
+  },
+  {
+   "name": "Terminal, escalera oeste 1",
+   "from_tsz": [
+    -372.52,
+    -78.21,
+    3.6
+   ],
+   "to_tsz": [
+    -370.17,
+    -79.94,
+    2.77
+   ],
+   "width": 1.2,
+   "step": 0.225
+  },
+  {
+   "name": "Terminal, escalera oeste 2",
+   "from_tsz": [
+    -370.17,
+    -79.94,
+    2.77
+   ],
+   "to_tsz": [
+    -369.29,
+    -80.92,
+    1.93
+   ],
+   "width": 1.2,
+   "step": 0.225
+  },
+  {
+   "name": "Terminal, escalera oeste 3",
+   "from_tsz": [
+    -369.29,
+    -80.92,
+    1.93
+   ],
+   "to_tsz": [
+    -368.53,
+    -82.01,
+    1.1
+   ],
+   "width": 1.2,
+   "step": 0.225
+  },
+  {
+   "name": "Terminal, escalera oeste 4",
+   "from_tsz": [
+    -368.53,
+    -82.01,
+    1.1
+   ],
+   "to_tsz": [
+    -367.92,
+    -83.18,
+    0.27
+   ],
+   "width": 1.2,
+   "step": 0.225
+  },
+  {
+   "name": "Terminal, escalera oeste 5",
+   "from_tsz": [
+    -367.92,
+    -83.18,
+    0.27
+   ],
+   "to_tsz": [
+    -367.66,
+    -83.86,
+    0.05
+   ],
+   "width": 1.2,
+   "step": 0.225
+  },
+  {
+   "name": "Sendero de la escalera oeste 1",
+   "from_tsz": [
+    -367.66,
+    -83.86,
+    0.05
+   ],
+   "to_tsz": [
+    -366.72,
+    -87.35,
+    0.05
+   ],
+   "width": 1.2
+  },
+  {
+   "name": "Sendero de la escalera oeste 2",
+   "from_tsz": [
+    -366.72,
+    -87.35,
+    0.05
+   ],
+   "to_tsz": [
+    -368.29,
+    -92.24,
+    0.05
+   ],
+   "width": 1.2
+  },
+  {
+   "name": "Terminal, paso al muelle",
+   "from_tsz": [
+    -341.01,
+    -38.73,
+    3.6
+   ],
+   "to_tsz": [
+    -342.72,
+    -41.55,
+    3.6
+   ],
+   "width": 1.2
+  },
+  {
+   "name": "Terminal, vestibulo",
+   "from_tsz": [
+    -342.72,
+    -41.55,
+    3.6
+   ],
+   "to_tsz": [-370.03, -24.97, 3.6],
+   "width": 1.4
+  },
+  {
+   "name": "Terminal, sala al muelle 1",
+   "from_tsz": [
+    -372.46,
+    -22.33,
+    3.6
+   ],
+   "to_tsz": [
+    -371.06,
+    -20.02,
+    3.6
+   ],
+   "width": 1.2
+  },
+  {
+   "name": "Terminal, sala al muelle 2",
+   "from_tsz": [-378.24, -19.52, 3.6],
+   "to_tsz": [-376.53, -16.7, 3.6],
+   "width": 1.6
+  },
+  {
+   "name": "Terminal, sala al muelle 3",
+   "from_tsz": [-394.87, -9.42, 3.6],
+   "to_tsz": [-393.15, -6.6, 3.6],
+   "width": 1.6
+  },
+  {
+   "name": "Sala, puertas de vidrio",
+   "from_tsz": [
+    -392.6,
+    -22.84,
+    3.6
+   ],
+   "to_tsz": [
+    -397.73,
+    -19.73,
+    3.6
+   ],
+   "width": 1.4
+  },
+  {
+   "name": "Sala, pasillo oeste",
+   "from_tsz": [
+    -392.6,
+    -22.84,
+    3.6
+   ],
+   "to_tsz": [
+    -368.9,
+    -38.53,
+    3.6
+   ],
+   "width": 1.4
+  }
+ ],
+ "sense_ok": [
+  {
+   "ts": [
+    -346.45,
+    -77.66
+   ],
+   "radius": 5.8,
+   "why": "closed sliding gate: video PERFIL VIAJERO frame 351 s and Street View gb8l4u August 2023"
+  },
+  {
+   "ts": [
+    -357.11,
+    -92.13
+   ],
+   "radius": 5.0,
+   "why": "yellow posts on the asphalt between the kerb and the painted line: Street View gb8l4u August 2023"
+  }
+ ]
+}

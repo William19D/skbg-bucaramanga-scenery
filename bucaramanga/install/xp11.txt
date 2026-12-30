@@ -1,0 +1,78 @@
+SKBG - Aeropuerto Internacional Palonegro - X-Plane 11 - version 1.0.0
+
+INSTALL FIRST (free, from their authors; not included)
+- 3D People Library: https://flyawaysimulation.com/downloads/files/24313/3d-people-library/
+- ALES Developer Library: https://forums.x-plane.org/files/file/53427-ales-developer-library/
+- MisterX Library: https://forums.x-plane.org/files/file/28167-misterx-library-and-static-aircraft-extension/
+Without them the airport still loads, but those objects are not seen.
+
+INSTALL
+1. Take any other scenery of SKBG out of X-Plane 11/Custom Scenery, older versions of this one too: files of both would be mixed.
+2. Copy the folders SKBG_Bucaramanga_Palonegro and zzz_SKBG_terrain into X-Plane 11/Custom Scenery.
+3. Start X-Plane 11 once, close it, and open Custom Scenery/scenery_packs.ini: SKBG_Bucaramanga_Palonegro must be above Global Airports and above any mesh or orthophoto, and zzz_SKBG_terrain must be the last line.
+   X-Plane writes new folders at the top of that file: move the line of zzz_SKBG_terrain to the end yourself. Above other airports of the same square degree it hides them.
+   (Only another mesh or orthophoto of the same tile goes under it.)
+
+RELIEF
+zzz_SKBG_terrain is the ground of the airport: ramps, banks and the road in front of the terminal, one storey above the apron.
+It replaces the default terrain of its tile (1 x 1 degree). Without it the buildings of the land side float or sink.
+
+NIGHT
+The lamps light the ground only with Settings > Graphics > Visual Effects at High (HDR).
+
+BOARDING BRIDGES
+Stands 1 to 5 have moving bridges, without plugins. Stop on the line of the stand, set the parking brake and shut down engine 1: the bridge comes to the door while the engine
+runs down, and goes back when you start it again. Keep the brake set until then: released with the engine off, the bridge jumps to its parked place. They know the usual single-aisle airliners: A320 family, 737, E-Jets, MD-80, 757.
+
+MARSHALLERS
+At each of the stands 1 to 5 a marshaller stands on the line and guides the airplane that you fly, without plugins. They stand still until your airplane is in front of their gate and turned to it, with engine 1 running:
+only the marshaller of that gate moves. Taxi at less than 10 knots. The signals:
+- one arm stretched out and still, the other forearm beckoning, from level to upright: turn to the side of the still arm, also for small corrections on the straight;
+- both forearms beckoning, from level to upright: straight ahead;
+- both arms patting the air: slower (you have more than 10 knots, or more than 8 near the end);
+- arms level, then going up until the wands cross: stop. They cross when the nose wheel is on its line, the one for propeller airplanes or the one for jets.
+Set the parking brake, and the arms go down. Shut down engine 1, and the marshaller steps beside the line to leave room for the tug. Only your own airplane is seen, not the traffic of the simulator.
+The plugin AutoDGS stays off at this airport (file no_autodgs), or a second marshaller would stand in front of you.
+
+ILS
+Runway 35 has the ILS of X-Plane's own navigation data: IBGA, 110.70 MHz. The localizer behind the threshold of runway 17 is the one that X-Plane draws.
+The glide path mast is ours, where the real one stands. The one of X-Plane stood in front of the PAPI, and only a library entry can take it away, which holds for the whole world:
+while this scenery is installed, the glide path masts of all other airports are drawn by a model of this package too. Their ILS works as before.
+
+PUSHBACK
+No tug waits in front of the gates. The one of X-Plane is parked in the yard of the ground equipment, east of the apron, and comes along the service lane when you ask X-Plane for a pushback.
+It is the only service vehicle that X-Plane drives here.
+
+HANGARS
+Nine start positions lie inside the hangars of the Golf apron. In the list of ramp starts their names begin with Hangar: LANS, FCV, rayado, abovedado, rojo, gris, TAR Tadema, Aviacol and de cuadros.
+The gates stand open: start the engine and taxi straight out. Only the airplane that you fly starts there, X-Plane puts no other traffic in hangars.
+Largest airplane that gets out without touching anything, wing span x length in metres: LANS 16.6 x 13.4; FCV, rojo and gris 15 x 12; de cuadros 15.4 x 11; abovedado 14 x 12;
+TAR Tadema 13 x 9.5; rayado 12 x 9; Aviacol 11 x 9 (a Cessna 172 has 11 x 8.3).
+
+SUPPOSED, BECAUSE NO PICTURE SHOWS IT
+- Texts of the eight narrow plates along the taxiways (G10 / 12, G5 / G9, C1 / C2, 35 / 17): place and shape are real, the letters cannot be read.
+- Inside of the terminal beyond what two videos show; inside of the tower, the fire station and the air traffic building.
+- Below the terminal: what the blocks of the pier hide on the videos (a few columns, the east wall). Rear door of the fire station; walls of two blue sheds.
+- Check-in hall: desks 37 to 42 and the backs of the hanging signs; the passage beside the shop, which ends in closed doors; furniture inside the shops.
+- Flight boards: the real departures of 25 December 2026 from 14:00 on. A gate only where the airline publishes it (LATAM); which flights are boarding is supposed.
+- Rain streaks and dust on the walls: how strong they are is read on photos and videos, which streak lies where is not.
+- Light behind the high windows of the terminal and in the tunnels of the bridges at night.
+- Telecommunication towers on the hill: place and height measured, bracing and antennas simplified; houses at their feet simplified.
+- Hangars: every gate is shown open, some were closed on the videos. Lamps, fire extinguishers and part of the furniture where no video shows the inside. The names of the start positions
+  describe the hangars: their real numbers are unknown. The word TADEMA is written with a similar font.
+- Marshallers: seen on a video of 24 December 2026 at stand 4, on the line, from behind; the front of the vest and the other four stands are supposed.
+- Fence north-east behind the lake, west of the southern half of the runway and along the public road.
+The works of December 2026 are shown as they were that month: fresh asphalt at runway 35, cut slopes, mounds and earth roads.
+
+IF SOMETHING LOOKS WRONG
+Open an issue with a screenshot and the file Log.txt: https://github.com/William19D/skbg-bucaramanga-scenery/issues
+
+CREDITS
+Contains data from OpenStreetMap contributors, ODbL. https://www.openstreetmap.org/copyright
+The hills around the airport were produced using Copernicus WorldDEM-90 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+Also with heights of the Shuttle Radar Topography Mission (NASA, NGA).
+
+Not for real navigation.
+
+LICENSE
+Free to use, share and convert to another simulator, never for sale. LICENSE.txt says what is allowed and what is not.

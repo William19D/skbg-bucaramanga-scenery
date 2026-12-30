@@ -1,0 +1,561 @@
+{
+ "rooms": {
+  "Terminal_Comercial": [
+   {
+    "outline": [
+     [
+      -484.510869,
+      9.79727100000001
+     ],
+     [
+      -492.631184,
+      14.727961000000008
+     ],
+     [
+      -479.499978,
+      36.35364200000001
+     ],
+     [
+      -471.379663,
+      31.42295200000001
+     ]
+    ],
+    "z": 5.3,
+    "cell": 8,
+    "range_m": 14,
+    "strength": 0.6,
+    "down": true
+   }
+  ],
+  "Muelle": [
+   {
+    "outline": [
+     [
+      -299.97305800000004,
+      -54.873070000000006
+     ],
+     [
+      -411.26411199999995,
+      12.703334000000012
+     ],
+     [
+      -409.291836,
+      15.951460000000012
+     ],
+     [
+      -298.000782,
+      -51.624944000000006
+     ]
+    ],
+    "z": 5.6,
+    "cell": 8,
+    "range_m": 14,
+    "strength": 0.6,
+    "down": true
+   },
+   {
+    "outline": [
+     [
+      -362.99746500000003,
+      -25.144804999999998
+     ],
+     [
+      -396.589926,
+      -4.747318999999983
+     ],
+     [
+      -393.216296,
+      0.8086860000000087
+     ],
+     [
+      -359.62383500000004,
+      -19.588800000000006
+     ]
+    ],
+    "z": 5.4,
+    "cell": 8,
+    "range_m": 14,
+    "strength": 0.6,
+    "down": true
+   }
+  ]
+ },
+ "links": [
+  {
+   "name": "Enlace terminal-muelle",
+   "from_tsz": [
+    -341.47,
+    -39.5,
+    3.6
+   ],
+   "to_tsz": [
+    -336.49,
+    -31.3,
+    4.2
+   ],
+   "width": 1.4
+  },
+  {
+   "name": "Muelle, de punta a punta",
+   "from_tsz": [
+    -299.91,
+    -52.46,
+    4.2
+   ],
+   "to_tsz": [
+    -405.13,
+    11.44,
+    4.2
+   ],
+   "width": 1.6
+  },
+  {
+   "name": "Muelle, puerta al puente 1",
+   "from_tsz": [
+    -299.86,
+    -52.37,
+    4.2
+   ],
+   "to_tsz": [
+    -298.25,
+    -49.72,
+    4.2
+   ],
+   "width": 1.4
+  },
+  {
+   "name": "Muelle, puerta al puente 2",
+   "from_tsz": [
+    -332.77,
+    -32.39,
+    4.2
+   ],
+   "to_tsz": [
+    -331.16,
+    -29.74,
+    4.2
+   ],
+   "width": 1.4
+  },
+  {
+   "name": "Muelle, puerta al puente 3",
+   "from_tsz": [
+    -362.26,
+    -14.48,
+    4.2
+   ],
+   "to_tsz": [
+    -360.65,
+    -11.83,
+    4.2
+   ],
+   "width": 1.4
+  },
+  {
+   "name": "Muelle, puerta al puente 4",
+   "from_tsz": [
+    -405.08,
+    11.52,
+    4.2
+   ],
+   "to_tsz": [
+    -403.47,
+    14.17,
+    4.2
+   ],
+   "width": 1.4
+  },
+  {
+   "name": "Edificio oriental, puerta al puente 5",
+   "from_tsz": [
+    -452.73,
+    39.4,
+    4.2
+   ],
+   "to_tsz": [
+    -450.65,
+    42.82,
+    4.2
+   ],
+   "width": 1.4
+  },
+  {
+   "name": "Sala, del terminal a la rampa",
+   "from_tsz": [
+    -371.11,
+    -20.1,
+    3.6
+   ],
+   "to_tsz": [
+    -367.87,
+    -15.64,
+    3.6
+   ],
+   "width": 0.8
+  },
+  {
+   "name": "Sala, rampa",
+   "from_tsz": [
+    -367.87,
+    -15.64,
+    3.6
+   ],
+   "to_tsz": [
+    -377.02,
+    -10.08,
+    4.2
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Sala, paso al muelle",
+   "from_tsz": [
+    -377.02,
+    -10.08,
+    4.2
+   ],
+   "to_tsz": [
+    -375.04,
+    -6.83,
+    4.2
+   ],
+   "width": 1.6
+  },
+  {
+   "name": "Escalera del puente 3, rellano",
+   "from_tsz": [
+    -358.8,
+    -13.89,
+    4.2
+   ],
+   "to_tsz": [
+    -358.07,
+    -12.69,
+    4.2
+   ],
+   "width": 0.8
+  },
+  {
+   "name": "Escalera del puente 3, tramo alto",
+   "from_tsz": [
+    -357.94,
+    -12.77,
+    4.2
+   ],
+   "to_tsz": [
+    -354.18,
+    -15.06,
+    2.04
+   ],
+   "width": 0.8
+  },
+  {
+   "name": "Escalera del puente 3, tramo bajo",
+   "from_tsz": [
+    -354.25,
+    -15.01,
+    2.04
+   ],
+   "to_tsz": [
+    -356.12,
+    -18.09,
+    0
+   ],
+   "width": 0.8
+  },
+  {
+   "name": "Terraza, cabeza de la escalera",
+   "from_tsz": [
+    -498.79,
+    30.24,
+    3.45
+   ],
+   "to_tsz": [
+    -500.24,
+    29.88,
+    3.45
+   ],
+   "width": 1.0
+  },
+  {
+   "name": "Escalera de la terraza",
+   "from_tsz": [
+    -500.24,
+    29.88,
+    3.45
+   ],
+   "to_tsz": [
+    -498.31,
+    21.95,
+    0
+   ],
+   "width": 1.2
+  },
+  {
+   "name": "Terraza, de la escalera a las puertas",
+   "from_tsz": [
+    -498.38,
+    30.35,
+    3.45
+   ],
+   "to_tsz": [
+    -484.85,
+    33.72,
+    3.45
+   ],
+   "width": 0.8
+  },
+  {
+   "name": "Terraza, puerta 1",
+   "from_tsz": [
+    -484.85,
+    33.72,
+    3.45
+   ],
+   "to_tsz": [
+    -482.25,
+    31.24,
+    3.45
+   ],
+   "width": 0.8
+  },
+  {
+   "name": "Terraza, puerta 2",
+   "from_tsz": [
+    -485.18,
+    28.92,
+    3.45
+   ],
+   "to_tsz": [
+    -484.07,
+    28.25,
+    3.45
+   ],
+   "width": 0.8
+  },
+  {
+   "name": "Terraza, puerta 3",
+   "from_tsz": [
+    -490.16,
+    21.88,
+    3.45
+   ],
+   "to_tsz": [
+    -487.76,
+    20.43,
+    3.45
+   ],
+   "width": 1.2
+  },
+  {
+   "name": "Anden oriental, sendero",
+   "from_tsz": [
+    -469.78,
+    -19.13,
+    3.6
+   ],
+   "to_tsz": [
+    -483.72,
+    -10.67,
+    2.43
+   ],
+   "width": 0.8
+  },
+  {
+   "name": "Anden oriental, balcon",
+   "from_tsz": [
+    -468.99,
+    -17.82,
+    3.6
+   ],
+   "to_tsz": [
+    -482.24,
+    -9.77,
+    2.7
+   ],
+   "width": 0.9
+  },
+  {
+   "name": "Carril de taxis, anden cubierto",
+   "from_tsz": [
+    -482.87,
+    -7.34,
+    0.15
+   ],
+   "to_tsz": [
+    -469.19,
+    -15.65,
+    0.15
+   ],
+   "width": 0.9
+  },
+  {
+   "name": "Carril de taxis, subida al anden cubierto",
+   "from_tsz": [
+    -473.34,
+    -10.91,
+    0
+   ],
+   "to_tsz": [
+    -474.48,
+    -12.79,
+    0.15
+   ],
+   "width": 1.0
+  }
+ ],
+ "sense_ok": [
+  {
+   "ts": [
+    -479.4,
+    39.8
+   ],
+   "radius": 0.8,
+   "why": "Terminal_Comercial: wall pieces beside the Deprisa door, not posts: the building is there in video V4 and on the satellite; the polygon Patio de locales runs into it"
+  },
+  {
+   "ts": [
+    -479.6,
+    39.6
+   ],
+   "radius": 0.8,
+   "why": "Terminal_Comercial: wall pieces beside the Deprisa door, not posts: the building is there in video V4 and on the satellite; the polygon Patio de locales runs into it"
+  },
+  {
+   "ts": [
+    -479.8,
+    39.3
+   ],
+   "radius": 0.8,
+   "why": "Terminal_Comercial: wall pieces beside the Deprisa door, not posts: the building is there in video V4 and on the satellite; the polygon Patio de locales runs into it"
+  },
+  {
+   "ts": [
+    -479.4,
+    38.3
+   ],
+   "radius": 0.8,
+   "why": "Terminal_Comercial: wall pieces beside the Deprisa door, not posts: the building is there in video V4 and on the satellite; the polygon Patio de locales runs into it"
+  },
+  {
+   "ts": [
+    -480.5,
+    38.1
+   ],
+   "radius": 0.8,
+   "why": "Terminal_Comercial: wall pieces beside the Deprisa door, not posts: the building is there in video V4 and on the satellite; the polygon Patio de locales runs into it"
+  },
+  {
+   "ts": [
+    -476.1,
+    55.4
+   ],
+   "radius": 0.8,
+   "why": "Muelle_Oriental: posts of the covered walk v -62.6 to -65.6: satellite and video V4; the walk is for people, the polygon Patio de locales covers it"
+  },
+  {
+   "ts": [
+    -458.0,
+    44.6
+   ],
+   "radius": 0.8,
+   "why": "Muelle_Oriental: posts of the covered walk v -62.6 to -65.6: satellite and video V4; the walk is for people, the polygon Patio de locales covers it"
+  },
+  {
+   "ts": [
+    -462.3,
+    47.2
+   ],
+   "radius": 0.8,
+   "why": "Muelle_Oriental: posts of the covered walk v -62.6 to -65.6: satellite and video V4; the walk is for people, the polygon Patio de locales covers it"
+  },
+  {
+   "ts": [
+    -466.6,
+    49.8
+   ],
+   "radius": 0.8,
+   "why": "Muelle_Oriental: posts of the covered walk v -62.6 to -65.6: satellite and video V4; the walk is for people, the polygon Patio de locales covers it"
+  },
+  {
+   "ts": [
+    -470.8,
+    52.3
+   ],
+   "radius": 0.8,
+   "why": "Muelle_Oriental: posts of the covered walk v -62.6 to -65.6: satellite and video V4; the walk is for people, the polygon Patio de locales covers it"
+  },
+  {
+   "ts": [
+    -475.0,
+    54.9
+   ],
+   "radius": 0.8,
+   "why": "Muelle_Oriental: posts of the covered walk v -62.6 to -65.6: satellite and video V4; the walk is for people, the polygon Patio de locales covers it"
+  },
+  {
+   "ts": [
+    -485.9,
+    47.0
+   ],
+   "radius": 0.8,
+   "why": "Caseta_LATAM: corner of the LATAM hut: video V4 and satellite"
+  },
+  {
+   "ts": [
+    -319.6,
+    -41.5
+   ],
+   "radius": 0.8,
+   "why": "Muelle: back columns of corridor 1 at u 45.9 (on the grass island) and u 32.1, v -67: front row and the back one at u 32 seen in V2, 22 December 2026, the back one at u 45.9 supposed; the road polygon Via interna is 1 m too wide there"
+  },
+  {
+   "ts": [
+    -307.8,
+    -48.7
+   ],
+   "radius": 0.8,
+   "why": "Muelle: back columns of corridor 1 at u 45.9 (on the grass island) and u 32.1, v -67: front row and the back one at u 32 seen in V2, 22 December 2026, the back one at u 45.9 supposed; the road polygon Via interna is 1 m too wide there"
+  },
+  {
+   "ts": [
+    -472.2,
+    -18.5
+   ],
+   "radius": 0.8,
+   "why": "Anden_Oriental: posts of the white sheet on the kerb of the front path: satellite; the polygon Via del terminal overlaps the path by .7 m"
+  },
+  {
+   "ts": [
+    -475.2,
+    -16.7
+   ],
+   "radius": 0.8,
+   "why": "Anden_Oriental: posts of the white sheet on the kerb of the front path: satellite; the polygon Via del terminal overlaps the path by .7 m"
+  },
+  {
+   "ts": [
+    -478.2,
+    -14.9
+   ],
+   "radius": 0.8,
+   "why": "Anden_Oriental: posts of the white sheet on the kerb of the front path: satellite; the polygon Via del terminal overlaps the path by .7 m"
+  },
+  {
+   "ts": [
+    -481.1,
+    -13.1
+   ],
+   "radius": 0.8,
+   "why": "Anden_Oriental: posts of the white sheet on the kerb of the front path: satellite; the polygon Via del terminal overlaps the path by .7 m"
+  },
+  {
+   "ts": [
+    -484.1,
+    -11.3
+   ],
+   "radius": 0.8,
+   "why": "Anden_Oriental: posts of the white sheet on the kerb of the front path: satellite; the polygon Via del terminal overlaps the path by .7 m"
+  }
+ ]
+}

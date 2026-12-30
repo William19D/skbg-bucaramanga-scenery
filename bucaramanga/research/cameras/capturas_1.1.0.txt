@@ -1,0 +1,24 @@
+# Cameras of the captures of the owner (version 1.1.0, X-Plane 11, 25 Dec 2026), solved on known marks with the 60 degrees of X-Plane: 2 to 11 px on 1280.
+# One per line, as `apt.py look bucaramanga --sim xp11 --shot "..."` takes them; n... with --night. The number is the one of research/capturas_1.1.0.
+c73;-209.13,-46.91,42.66;-274.88,-89.64,-19.40;31.18    # stands G8 and G9
+c75;-470.52,-168.23,82.56;-451.76,-82.66,34.32;31.18    # land side and car park
+c77;-391.17,-56.12,5.35;-402.37,-50.49,5.45;24    # check-in hall (near the capture, not solved)
+c78;-397.76,-53.29,5.70;-400.14,-51.44,6.02;60    # flight board (near the capture, not solved)
+c80;-474.38,76.95,21.25;-417.19,20.79,-38.54;31.18    # stand 5
+c81;-308.79,-18.18,12.27;-266.75,-101.85,-22.84;31.18    # bridge 1
+c82;-70.25,-660.56,17.60;-105.91,-568.29,2.95;31.18    # taxiway A towards the tower
+c83;85.48,217.21,162.59;48.43,300.36,121.20;31.18    # from the north towards 35
+c84;29.08,1046.57,226.64;5.04,1047.01,129.57;31.18    # threshold 35
+c85;95.23,794.61,4.82;20.88,739.55,-33.12;31.18    # southern windsock
+c86;-72.35,1349.95,6.35;-72.67,1250.71,-5.95;31.18    # threshold 35 from the south
+c87;-193.17,729.72,128.74;-210.10,638.91,90.44;31.18    # southern lake
+c89;-117.81,-287.40,12.20;-203.03,-336.45,-6.00;31.18    # yard of the fire station
+c90;-36.41,-324.36,153.75;-96.62,-364.98,85.01;31.18    # slopes north of the fire station
+c91;-227.31,-383.97,65.31;-309.69,-377.25,9.01;31.18    # air traffic building
+c92;-412.23,-262.94,57.20;-333.15,-288.86,1.75;31.18    # gate of the air traffic building, village road
+c93;-501.27,-119.44,40.07;-476.20,-57.63,-34.44;31.18    # avenue beside the plaza
+c94;-256.5,-211.5,1.9;-248.1,-212.8,2.6;35    # mark of the ACA (near the capture, not solved)
+c95;-467.63,-691.67,205.01;-393.30,-731.70,151.42;31.18    # northern lake
+n88;-362.5,261.8,95;-380.1,20.9,4;34    # the airport at night (near the capture, not solved)
+n88c;-331.0,34.4,9;-387.2,5.3,7;28    # bridges and pier
+n88e;-421.7,87.2,8;-475.0,61.0,7;26    # bridge 5

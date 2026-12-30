@@ -1,0 +1,206 @@
+{
+ "sense_ok": [
+  {
+   "ts": [
+    -406.39,
+    -90.64
+   ],
+   "radius": 0.7,
+   "why": "lamp post between the backs of two rows of bays (Street View of August 2023)"
+  },
+  {
+   "ts": [
+    -421.18,
+    -81.66
+   ],
+   "radius": 0.7,
+   "why": "lamp post between the backs of two rows of bays (Street View of August 2023)"
+  },
+  {
+   "ts": [
+    -436.31,
+    -72.47
+   ],
+   "radius": 0.7,
+   "why": "lamp post between the backs of two rows of bays (Street View of August 2023)"
+  },
+  {
+   "ts": [
+    -451.18,
+    -63.44
+   ],
+   "radius": 0.7,
+   "why": "lamp post between the backs of two rows of bays (Street View of August 2023)"
+  },
+  {
+   "ts": [
+    -465.71,
+    -54.62
+   ],
+   "radius": 0.7,
+   "why": "lamp post between the backs of two rows of bays (Street View of August 2023)"
+  },
+  {
+   "ts": [
+    -481.44,
+    -45.07
+   ],
+   "radius": 0.7,
+   "why": "lamp post between the backs of two rows of bays (Street View of August 2023)"
+  }
+ ],
+ "edges_ok": [
+  {
+   "ts": [
+    -249.2,
+    89.9
+   ],
+   "radius": 3,
+   "why": "border: corner of the box at the end of the drain beside the apron (S1)"
+  },
+  {
+   "ts": [
+    -506.7,
+    -50.3
+   ],
+   "radius": 9,
+   "why": "border: planted strip between the sidewalk and the first row of bays (S1)"
+  },
+  {
+   "ts": [
+    -300.1,
+    -245.1
+   ],
+   "radius": 8,
+   "why": "border: gap between the walls of two hangars (S1)"
+  },
+  {
+   "ts": [
+    -232.9,
+    -253.9
+   ],
+   "radius": 8,
+   "why": "border: gap between the walls of two hangars (S1)"
+  },
+  {
+   "ts": [
+    -523.1,
+    -114.7
+   ],
+   "radius": 4,
+   "why": "border: verge between the yard of the taxis and its road (S1)"
+  },
+  {
+   "ts": [
+    -384.7,
+    -90.3
+   ],
+   "radius": 2,
+   "why": "border: planted corner between the road of the terminal and the parking (S1)"
+  },
+  {
+   "ts": [
+    -516.3,
+    -33.7
+   ],
+   "radius": 3,
+   "why": "border: tree and lawn between the bay and the sidewalk (S1)"
+  },
+  {
+   "ts": [
+    -120.3,
+    931.5
+   ],
+   "radius": 3,
+   "why": "border: lawn between the drain and the taxiway (S1)"
+  },
+  {
+   "ts": [
+    -121.5,
+    925.3
+   ],
+   "radius": 3,
+   "why": "border: lawn between the drain and the taxiway (S1)"
+  },
+  {
+   "ts": [
+    -289.3,
+    -172.7
+   ],
+   "radius": 3,
+   "why": "border: edge of the drain beside the apron of the hangars (S1)"
+  },
+  {
+   "ts": [
+    -538.5,
+    -116.1
+   ],
+   "radius": 2,
+   "why": "border: verge between the yard of the taxis and its road (S1)"
+  },
+  {
+   "ts": [
+    -285.7,
+    -62.1
+   ],
+   "radius": 1.5,
+   "why": "border: corner of the garden of the tower, with its kerb (S1)"
+  },
+  {
+   "ts": [
+    -530.1,
+    -72.9
+   ],
+   "radius": 1.5,
+   "why": "border: corner between the yard of the taxis and the sidewalk (S1)"
+  },
+  {
+   "ts": [
+    -361.1,
+    -243.7
+   ],
+   "radius": 14,
+   "why": "border: strip of grass between the kerb of the road of the village and its walkway (S1, panoramas of August 2023)"
+  },
+  {
+   "ts": [
+    -478.0,
+    110.8
+   ],
+   "radius": 2,
+   "why": "border: corner between the yard of the equipment and its road (S1)"
+  },
+  {
+   "ts": [
+    -165.9,
+    -325.8
+   ],
+   "radius": 3,
+   "why": "border: corner behind the wall of the fire station (S1)"
+  },
+  {
+   "ts": [
+    76.6,
+    764.4
+   ],
+   "radius": 2.5,
+   "why": "border: the ring of the windsock touches the drain (S1)"
+  },
+  {
+   "ts": [
+    -125.0,
+    896.0
+   ],
+   "radius": 5,
+   "why": "border: the old asphalt of taxiway A reaches the drain here, the lawn between them ends in a point (S1)"
+  },
+  {
+   "ts": [
+    -493.0,
+    -111.0
+   ],
+   "radius": 4,
+   "why": "border: planted strip with a tree between the lane and the exit of the yard of the taxis (S1)"
+  }
+ ]
+}

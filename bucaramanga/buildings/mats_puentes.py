@@ -1,0 +1,23 @@
+"""Materials of the boarding bridges. Colours read on: stand 2 photo (2020-21), video ImusIXb0XyE (about 2025, overcast) and video rO9GLXoJZiQ (22 Dec 2026), corrected with the white of the same picture."""
+MATERIALS = {
+    "bridge_white": dict(base="metal_white", color=(224, 224, 217), rough=.5, metal=.05, vary=.05, vary_size=.5, streaks=.14),
+    "bridge_roof": dict(base="metal_white", color=(222, 226, 226), rough=.6, metal=.05, vary=.10, vary_size=.4),
+    "bridge_strip": dict(base="metal_white", color=(196, 203, 198), rough=.55, metal=.05, vary=.05),
+    "bridge_beige": dict(base="metal_white", color=(196, 184, 160), rough=.6, metal=.05, vary=.08, streaks=.12),
+    "bridge_curtain": dict(base="metal_grey", color=(136, 142, 145), rough=.55, metal=.15, vary=.04),
+    "bridge_curtain_dark": dict(base="metal_grey", color=(84, 98, 110), rough=.55, metal=.15, vary=.05),
+    "bridge_slot": dict(base="dark_grey", color=(104, 111, 115), rough=.7),
+    "bridge_rim": dict(base="dark_grey", color=(62, 68, 72), rough=.6),
+    "bridge_glass": dict(base="glass_black", color=(34, 50, 55), rough=.10),
+    "bridge_glass_in": dict(base="glass_black", color=(46, 66, 68), rough=.12),
+    "bridge_bellows": dict(base="rubber", color=(84, 87, 90), rough=.85, vary=.10, vary_size=2.0),
+    "bridge_bellows_edge": dict(base="rubber", color=(146, 149, 150), rough=.8),
+    "bridge_steel": dict(base="steel", color=(128, 126, 122), rough=.32, metal=.6),
+    "bridge_tread": dict(base="steel", color=(150, 153, 156), rough=.55, metal=.35, vary=.10),
+    "bridge_floor": dict(base="rubber", color=(66, 68, 70), rough=.9),
+    "bridge_number": dict(base="yellow", color=(236, 180, 62), rough=.45),
+    "lamp_bridge_number": dict(base="lamp_sign", color=(236, 180, 62), emit=(255, 204, 30), watts=16),
+    "lamp_bridge_amber": dict(base="lamp_amber", watts=.15),
+    "lamp_bridge_red": dict(base="lamp_red", watts=1.2),
+    "lamp_bridge_cabin": dict(base="lamp_white", color=(250, 248, 238), emit=(255, 244, 222), watts=45),
+}

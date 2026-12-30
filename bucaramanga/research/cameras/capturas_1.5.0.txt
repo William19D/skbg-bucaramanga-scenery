@@ -1,0 +1,10 @@
+# Cameras of the captures of the owner (version 1.5.0, X-Plane 11, 26 Dec 2026), as `apt.py look bucaramanga --sim xp11 --shot "..."` takes them. The number is the one of research/capturas_1.5.0.
+# 116 and 118 are solved (.6 and .8 pixels at 1280; masts, paint and island as control), the others stand near them.
+c111;66.00,905.00,7.50;55.00,749.00,1.00;31.18    # approach of 35: PAPI and the mast of the glide path
+c116;-278.23,152.86,96.55;-325.07,75.33,54.19;31.18    # apron side of terminal, pier and tower
+c118;-610.25,-138.61,198.57;-546.12,-105.28,129.45;31.18    # land side from the air
+# Frames of the videos the walls and the waiting hall were compared with (evidence.md)
+v3_3;-328.30,60.10,2.28;-381.09,-24.83,3.36;31.35    # V3, 3 s
+v3_10;-308.86,48.63,2.34;-362.81,-35.56,3.75;31.35    # V3, 10 s
+v2_294;-258.98,28.29,5.03;-318.53,-51.66,-2.85;30.64    # V2, 294 s
+v4_547;-394.38,-21.53,5.20;-365.87,-32.38,4.53;30.40    # V4, 547 s: waiting hall towards door 7
